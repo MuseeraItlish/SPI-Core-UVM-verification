@@ -88,6 +88,7 @@ Debugging simulation mismatches and analyzing functional behavior.
 
 -Cadence Xcelium
 -UVM
+-SystemVerilog
 
 ## Conclusion
 
