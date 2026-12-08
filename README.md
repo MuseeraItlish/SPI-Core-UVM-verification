@@ -36,7 +36,21 @@ SPI clock generation and clock divider
 
 MOSI and MISO interfaces
 
+# Verification Strategy
 
+-The verification process involved:
+
+-Analyzing the SPI Core RTL and identifying its interfaces and registers.
+
+-Developing reusable Wishbone and SPI Pin verification components.
+
+-Generating directed and constrained-random test scenarios.
+
+-Monitoring bus transactions and SPI serial communication.
+
+-Comparing actual DUT behavior against expected results using scoreboards.
+
+-Analyzing simulation logs and functional coverage
 ## SPI Pin UVC
 
 A separate SPI Pin UVC is used for pin-level verification.
