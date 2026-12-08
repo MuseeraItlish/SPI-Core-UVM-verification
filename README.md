@@ -51,6 +51,7 @@ MOSI and MISO interfaces
 -Comparing actual DUT behavior against expected results using scoreboards.
 
 -Analyzing simulation logs and functional coverage
+
 ## SPI Pin UVC
 
 A separate SPI Pin UVC is used for pin-level verification.
@@ -66,8 +67,28 @@ The SPI Pin Monitor observes the SPI clock and samples MOSI data from the DUT.
 
 The SPI Pin Driver provides MISO data to the DUT and models the behavior of an external SPI slave.
 
+## Key Learning Outcomes
+
+Developing a modular UVM verification environment.
+
+Working with Wishbone bus transactions.
+
+Building reusable drivers, monitors, and sequences.
+
+Implementing scoreboard-based functional checking.
+
+Developing a pin-level verification component for SPI communication.
+
+Applying directed and constrained-random testing.
+
+Debugging simulation mismatches and analyzing functional behavior.
+
+
 ## Tools and Technologies
 
 -Cadence Xcelium
 -UVM
 
+## Conclusion
+
+This project provided hands-on experience in functional verification of digital hardware using SystemVerilog and UVM. It involved developing a layered verification environment, extending bus-level checking to SPI pin-level communication, and validating the SPI Core through multiple directed and randomized test scenarios
